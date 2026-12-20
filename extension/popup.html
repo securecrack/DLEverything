@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon-48.png" alt="" class="logo">
+    <div class="titles">
+      <h1>DLEverything</h1>
+      <div id="tabinfo" class="muted">Checking this tab&hellip;</div>
+    </div>
+  </header>
+
+  <div id="helper-warn" class="banner hidden">
+    <strong>Helper not installed.</strong>
+    Download DLEverything-Setup.zip from
+    <a href="https://github.com/securecrack/DLEverything/releases/latest" target="_blank" rel="noreferrer">GitHub Releases</a>,
+    extract it, run <code>DLEverything-Setup.cmd</code> once, then reopen this popup.
+  </div>
+
+  <main>
+    <section id="ytdlp-section">
+      <h2>Download</h2>
+      <div id="probe-status" class="muted">Looking up this page with yt-dlp&hellip;</div>
+      <div id="probe-error" class="muted mono hidden"></div>
+
+      <div id="video-card" class="hidden">
+        <div id="video-title"></div>
+        <div id="video-meta" class="muted"></div>
+        <div id="quality-row" class="chips"></div>
+      </div>
+    </section>
+
+    <section id="sniff-section" class="hidden">
+      <h2>Detected media streams</h2>
+      <ul id="sniff-list"></ul>
+    </section>
+
+    <section id="job-section" class="hidden">
+      <div class="job-head">
+        <span id="job-label"></span>
+        <span id="job-percent" class="muted"></span>
+      </div>
+      <div class="bar"><div id="job-bar"></div></div>
+      <div id="job-msg" class="muted mono"></div>
+    </section>
+
+    <section class="record">
+      <button id="record-btn" class="secondary">● Record this tab (fallback)</button>
+      <div class="muted hint">For sites nothing can find &mdash; captures what&rsquo;s playing, in real time.</div>
+    </section>
+  </main>
+
+  <footer class="muted">yt-dlp engine &middot; Firefox cookies &middot; runs locally</footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

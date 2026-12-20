@@ -1,0 +1,21 @@
+# Python environment (created by installer)
+native-host/.venv/
+
+# Runtime artifacts
+native-host/__pycache__/
+native-host/host-error.log
+native-host/ytdl_native.json
+.amo-upload-uuid
+
+# Builds / tooling
+dist/
+web-ext-artifacts/
+node_modules/
+*.xpi
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

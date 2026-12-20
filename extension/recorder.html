@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>DLEverything — Record a tab</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: #12141c;
+      color: #e7e9f2;
+      font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      padding: 24px;
+    }
+    h1 { font-size: 20px; margin: 0; }
+    p { margin: 0; color: #8f96ad; max-width: 560px; text-align: center; }
+    video {
+      width: min(720px, 92vw);
+      border-radius: 10px;
+      background: #000;
+      border: 1px solid #262c42;
+      display: none;
+    }
+    .row { display: flex; gap: 10px; }
+    button {
+      appearance: none;
+      border: 0;
+      border-radius: 9px;
+      padding: 10px 20px;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    #start { background: #4f46e5; color: #fff; }
+    #stop { background: #b91c1c; color: #fff; }
+    button:disabled { opacity: 0.4; cursor: default; }
+    #status { min-height: 22px; color: #a5b4fc; }
+  </style>
+</head>
+<body>
+  <h1>Record a tab</h1>
+  <p>
+    Use this when a site can&rsquo;t be downloaded directly. Click <strong>Start recording</strong>,
+    then in Firefox&rsquo;s picker choose the <strong>tab that&rsquo;s playing the video</strong>.
+    If the picker offers <em>Share Tab Audio</em>, tick it.
+  </p>
+  <div class="row">
+    <button id="start">Start recording</button>
+    <button id="stop" disabled>Stop &amp; save</button>
+  </div>
+  <div id="status"></div>
+  <video id="preview" controls muted></video>
+  <script src="recorder.js"></script>
+</body>
+</html>

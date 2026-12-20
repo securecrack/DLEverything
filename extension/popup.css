@@ -1,0 +1,270 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 380px;
+  margin: 0;
+  font: 13px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #12141c;
+  color: #e7e9f2;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.muted {
+  color: #8f96ad;
+}
+
+.mono {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 11px;
+  word-break: break-all;
+}
+
+/* header */
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px 11px;
+  background: linear-gradient(135deg, #1c2236, #151826);
+  border-bottom: 1px solid #252b40;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  flex: none;
+}
+
+.titles {
+  min-width: 0;
+}
+
+h1 {
+  margin: 0;
+  font-size: 15px;
+  letter-spacing: 0.2px;
+}
+
+#tabinfo {
+  font-size: 11px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* banner */
+.banner {
+  margin: 10px 14px 0;
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: rgba(250, 204, 21, 0.12);
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  color: #fde68a;
+  font-size: 12px;
+}
+
+.banner code {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 1px 4px;
+  border-radius: 4px;
+  font-size: 11px;
+}
+
+.banner a {
+  color: #fef3c7;
+  text-decoration: underline;
+}
+
+/* main */
+main {
+  padding: 12px 14px 4px;
+}
+
+section {
+  margin-bottom: 14px;
+}
+
+h2 {
+  margin: 0 0 7px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #8f96ad;
+}
+
+#video-card {
+  background: #191d2b;
+  border: 1px solid #262c42;
+  border-radius: 10px;
+  padding: 10px 11px;
+}
+
+#video-title {
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 3px;
+  overflow-wrap: anywhere;
+}
+
+#video-meta {
+  font-size: 11px;
+  margin-bottom: 9px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip {
+  appearance: none;
+  border: 1px solid #2e3550;
+  background: #1d2233;
+  color: #dfe3f0;
+  border-radius: 7px;
+  padding: 5px 10px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s;
+}
+
+.chip:hover {
+  background: #262d45;
+  border-color: #3d476b;
+}
+
+.chip.primary {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: #fff;
+  font-weight: 600;
+}
+
+.chip.primary:hover {
+  background: #5b52f0;
+}
+
+/* sniff list */
+ul#sniff-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 190px;
+  overflow-y: auto;
+}
+
+ul#sniff-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: #191d2b;
+  border: 1px solid #262c42;
+  border-radius: 8px;
+  padding: 6px 7px 6px 10px;
+}
+
+.sniff-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 11px;
+  color: #b7bdd3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+}
+
+ul#sniff-list .chip {
+  flex: none;
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+/* job progress */
+#job-section {
+  background: #191d2b;
+  border: 1px solid #262c42;
+  border-radius: 10px;
+  padding: 10px 11px;
+}
+
+.job-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.bar {
+  height: 7px;
+  border-radius: 99px;
+  background: #262c42;
+  overflow: hidden;
+  margin-bottom: 7px;
+}
+
+#job-bar {
+  height: 100%;
+  width: 0;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  transition: width 0.25s ease;
+}
+
+#job-bar.done {
+  background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+/* record fallback */
+.record {
+  margin-top: 2px;
+}
+
+.secondary {
+  width: 100%;
+  appearance: none;
+  border: 1px solid #2e3550;
+  background: transparent;
+  color: #c8cee2;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.secondary:hover {
+  background: #1d2233;
+}
+
+.hint {
+  font-size: 11px;
+  margin-top: 5px;
+  text-align: center;
+}
+
+/* footer */
+footer {
+  padding: 8px 14px 11px;
+  border-top: 1px solid #20253a;
+  font-size: 10.5px;
+  text-align: center;
+}
