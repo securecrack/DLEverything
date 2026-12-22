@@ -1,6 +1,6 @@
 # DLEverything
 
-A Firefox add-on + small local helper that downloads the video **currently playing in the active tab** — using(https://github.com/yt-dlp/yt-dlp) for ~1,700 sites, with media-request sniffing for unknown sites and a real-time tab recorder as a last resort.
+A Firefox add-on + small local helper that downloads the video **currently playing in the active tab** — using [yt-dlp](https://github.com/yt-dlp/yt-dlp) for ~1,700 sites, with media-request sniffing for unknown sites and a real-time tab recorder as a last resort.
 
 ```
 Firefox add-on (popup UI)  ──native messaging──►  host.py  ──►  yt-dlp  ──►  Downloads/
